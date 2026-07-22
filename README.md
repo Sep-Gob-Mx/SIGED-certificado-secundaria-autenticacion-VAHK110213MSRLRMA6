@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-VAHK110213MSRLRMA6
+VAHK110213MSRLRMA6
